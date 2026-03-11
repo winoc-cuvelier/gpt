@@ -1,2 +1,2 @@
 # gpt
-gpt from scratch de Andrej Karpathy
+gpt from scratch à partir de Andrej Karpathy
